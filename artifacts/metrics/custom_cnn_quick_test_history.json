@@ -1,0 +1,11 @@
+[
+  {
+    "stage": "scratch",
+    "epoch": 1,
+    "train_loss": 1.2977414429187775,
+    "train_accuracy": 0.421875,
+    "validation_loss": 1.3886662125587463,
+    "validation_accuracy": 0.25,
+    "learning_rate": 0.001
+  }
+]

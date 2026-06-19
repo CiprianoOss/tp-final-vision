@@ -1,0 +1,20 @@
+[
+  {
+    "stage": "frozen_classifier",
+    "epoch": 1,
+    "train_loss": 1.532984882593155,
+    "train_accuracy": 0.25,
+    "validation_loss": 1.2863536477088928,
+    "validation_accuracy": 0.3125,
+    "learning_rate": 0.001
+  },
+  {
+    "stage": "layer4_finetuning",
+    "epoch": 1,
+    "train_loss": 1.095860317349434,
+    "train_accuracy": 0.578125,
+    "validation_loss": 0.8786682188510895,
+    "validation_accuracy": 0.65625,
+    "learning_rate": 0.0001
+  }
+]

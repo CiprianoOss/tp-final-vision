@@ -1,0 +1,52 @@
+{
+  "accuracy": 0.97625,
+  "balanced_accuracy": 0.97625,
+  "macro_f1": 0.9763484999731351,
+  "classification_report": {
+    "glioma": {
+      "precision": 0.9743589743589743,
+      "recall": 0.95,
+      "f1-score": 0.9620253164556962,
+      "support": 200.0
+    },
+    "meningioma": {
+      "precision": 0.9380952380952381,
+      "recall": 0.985,
+      "f1-score": 0.9609756097560975,
+      "support": 200.0
+    },
+    "no_tumor": {
+      "precision": 1.0,
+      "recall": 0.985,
+      "f1-score": 0.9924433249370277,
+      "support": 200.0
+    },
+    "pituitary": {
+      "precision": 0.9949494949494949,
+      "recall": 0.985,
+      "f1-score": 0.9899497487437185,
+      "support": 200.0
+    },
+    "accuracy": 0.97625,
+    "macro avg": {
+      "precision": 0.9768509268509268,
+      "recall": 0.97625,
+      "f1-score": 0.9763484999731351,
+      "support": 800.0
+    },
+    "weighted avg": {
+      "precision": 0.9768509268509269,
+      "recall": 0.97625,
+      "f1-score": 0.976348499973135,
+      "support": 800.0
+    }
+  },
+  "latency": {
+    "mean_ms": 27.17246400017757,
+    "median_ms": 25.46279999660328,
+    "p95_ms": 44.1438999841921,
+    "iterations": 100
+  },
+  "device": "cpu",
+  "split": "validation"
+}

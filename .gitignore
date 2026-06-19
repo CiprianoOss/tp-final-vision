@@ -1,0 +1,29 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Datasets: se descargan y preparan localmente
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/new_images/*
+!data/new_images/.gitkeep
+
+# Modelos pesados
+artifacts/checkpoints/*
+!artifacts/checkpoints/.gitkeep
+experiments/logs/*
+!experiments/logs/.gitkeep
+
+# Notebooks
+.ipynb_checkpoints/

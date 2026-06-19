@@ -1,0 +1,43 @@
+seed: 42
+
+data:
+  directory: data/processed
+  image_size: 224
+  batch_size: 32
+  num_workers: 0
+
+model:
+  name: custom_cnn
+  pretrained: false
+  num_classes: 4
+  dropout: 0.35
+
+training:
+  use_class_weights: true
+  epochs: 20
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  patience: 5
+
+augmentation:
+  rotation_degrees: 10
+  translate: 0.05
+  brightness: 0.1
+  contrast: 0.1
+
+output:
+  experiment_name: custom_cnn
+  checkpoint_directory: artifacts/checkpoints
+  metrics_directory: artifacts/metrics
+  training_curves_directory: reports/figures/training_curves
+  confusion_matrix_directory: reports/figures/confusion_matrices
+  predictions_directory: reports/tables
+  gradcam_directory: reports/figures/grad_cam
+
+evaluation:
+  latency_warmup: 10
+  latency_iterations: 100
+
+gradcam:
+  correct_examples: 8
+  incorrect_examples: 8
